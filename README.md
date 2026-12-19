@@ -20,32 +20,19 @@
 
 <img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1797707437-283247651.png" />
 
-## ⚔️ A COMPLETE OVERHAUL
-Touches every fiber of the game world. From the way you swing your sword to the way the world breathes around you, everything has been modernized:
-- Modern Visuals: This modlist uses Jiaye's Community Shaders﻿ suite to provide Screen Space Shadows, Grass Collision, and Parallax textures. It’s the cleanest, most modern look for Skyrim, optimized for high FPS and visual clarity.
-- Modern Combat: Combat is no longer a "swing and miss" affair. Powered by MCO/ADXP﻿ and the Dismemberment Framework﻿, finishing moves and heavy strikes now result in dynamic limb loss and realistic gore.
-- Living World: Overhauled cities, denser forests, and NPCs Appearances including AI Overhauls﻿.
-- Adult Immersion: OStim Standalone﻿ for seamless, interactive adult gameplay paired with TNG (The New Gentleman)﻿ and OBody NG﻿.
-- Uncompromising Detail: High-quality assets that bring the 2011 classic into 2026.
+## Enter a Brutal, Unforgiving World of Dark Fantasy and Desire.
+﻿Kirbymadness is a dark, unforgiving, and deeply immersive overhaul of The Elder Scrolls V: Skyrim Anniversary Edition (1.7.104). Its main goal is to bring together hardcore roleplay mechanics, punishing old-school RPG progression, and a wide range of adult systems (including mature quests, visceral combat, dynamic arousal, UBE 2.0 & HIMBO body support, and full OStim Standalone integration) into one cohesive, next-gen experience.
 
-<img alt="Image" src="https://raw.githubusercontent.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/refs/heads/main/kirbykings%20NSFW%20Media%201.png" />
+<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1797707844-271519029.png" />
 
-## ⚔️ADDITIONAL QUEST
-- Legacy of the Dragonborn v6
-- Beyond Skyrim Bruma
-- Wyrmstooth
-- Vigilant
-- Unslaad
-- Project AHO
-- Undeath Remastered﻿ including Undeath Classical Lichdom
-- Sidequests of Skyrim
-- House of Horrors
-- The Heart of Dibella
-- Baba Yaga & the Labyrinth
-- Paarthurnax
-- Amorous Adventures for Ostim
-- And many more.
+## ✨ KEY FEATURES
+- Next-Gen Visuals Powered by Open Shaders & PBR: Experience Skyrim through a new lens. Leveraging Open Shaders, NAT III weather, Lux / Lux Orbis lighting, and extensive PBR (Physically Based Rendering) textures across landscapes, architecture, and armors, every surface and environment is transformed into a masterpiece of light and shadow.
+- Unforgiving Requiem & Visceral MCO Combat: Built on a Requiem foundation (with Minor Arcana, More Unique Enemies, and Weapons & Armor Redone), Skyrim is now a deleveled, lethal world where preparation matters. Paired with MCO, SCAR, Precision, For Honor in Skyrim, and Dismembering Framework, every encounter demands timing, positioning, and stamina management.
+- Deep Adult & Roleplay Systems (OStim Standalone): Full integration of OStim Standalone (with OStim Romance, OCum Ascended, OVirginity Reflowered, OSL Aroused, OStim On Demand, Fertility Mode Reloaded, M.A.R.A.S, Sanguine's Trade, and Amorous Adventures) alongside Flower Girls and custom animation packs that blend into Tamriel.
+- High-End Character Overhaul (UBE 2.0, HIMBO & TNG): Detailed character customization featuring UBE 2.0, CBBE 3BA, HIMBO, and The New Gentleman (TNG). Complete with realistic skins, HDT-SMP hair and cloth physics, expressive facial animations, and overhauled NPC appearances across Skyrim.
+- Living, Breathing & Seasonal World: Overhauled cities (Grand Solitude, Whiterun Has Walls, The Great Cities, JK's Interiors, Snazzy Interiors, Northern Roads), denser forests (Nature of the Wild Lands & Happy Little Trees), dynamic Seasons of Skyrim, and survival mechanics (SunHelm & Campfire) that make exploration unpredictable and rewarding.
 
-<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1775044961-761544868.png" />
+<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1797708192-1493950211.png" />
 
-<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1775044960-1839293380.png" />
+## ❤️ CREDITS & SUPPORT
+Huge thanks to all the incredible mod authors, framework developers, and Skyrim modding community whose work makes Kirbymadness possible. If you enjoy the modlist and want to support future updates, performance optimizations, and new builds, consider supporting me via the Support Me link above!
