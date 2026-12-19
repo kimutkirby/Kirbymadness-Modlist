@@ -1,16 +1,14 @@
-<img alt="Image" src="https://raw.githubusercontent.com/kimutkirby/Skyrim-KIRBYKINGS-NSFW-Edition/refs/heads/main/Kirbykings%20NSFW%20Headpages%20WEBP.webp" />
+<img alt="Image" src="https://raw.githubusercontent.com/kimutkirby/Kirbymadness-Modlist/refs/heads/main/1%20Kirbymadness%20WEBP.webp" />
 
-<h3>The Next Generation of Skyrim Immersive Adult Adventure, designed for players who want a modern, high-fidelity Skyrim experience by leveraging the Community Shaders AIO by Jiaye, achieves stunning lighting, parallax, grass collisions and many more wohooooo!.</h3>
+<h3>Enter a Brutal, Unforgiving World of Dark Fantasy and Desire.
+﻿Kirbymadness is a dark, unforgiving, and deeply immersive overhaul of The Elder Scrolls V: Skyrim Anniversary Edition (1.7.104). Its main goal is to bring together hardcore roleplay mechanics, punishing old-school RPG progression, and a wide range of adult systems (including mature quests, visceral combat, dynamic arousal, UBE 2.0 & HIMBO body support, and full OStim Standalone integration) into one cohesive, next-gen experience..</h3>
 
 # 🌟INSTALLATION GUIDE: https://www.nexusmods.com/skyrimspecialedition/articles/11618
-# 🌟Downgrade: https://www.nexusmods.com/skyrimspecialedition/articles/12471
 
 ## 🌟LINKS
 - Nexus: https://www.nexusmods.com/profile/Kimutkirby
-- Discord Server: https://discord.com/invite/4N4rWBFVKP
 - Load Order Library: https://loadorderlibrary.com/lists/kirbykings-modlist-nsfw-edition-2
-- YouTube: https://youtube.com/@Kimuts
-- Support me on Patreon: https://www.patreon.com/11775487/join
+- Patreon: https://www.patreon.com/11775487/join
 - Buy Me A Coffe: https://www.buymeacoffee.com/Kimutkirby
 
 ## 🌟Requirements
@@ -20,7 +18,7 @@
 - [The Elder Scrolls V: Skyrim Anniversary Edition](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition) 
 - [Nexus Account](https://www.nexusmods.com)
 
-<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1788984179-1647758711.png" />
+<img alt="Image" src="https://staticdelivery.nexusmods.com/mods/1704/images/172496/172496-1797707437-283247651.png" />
 
 ## ⚔️ A COMPLETE OVERHAUL
 Touches every fiber of the game world. From the way you swing your sword to the way the world breathes around you, everything has been modernized:
