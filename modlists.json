@@ -1,38 +1,42 @@
 [
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
-    "title": "Johns Skyrim Makeover",
-    "description": "A complete visual makeover of Skyrim while sticking to the original system requirements!",
-    "author": "JohnDoe",
+    "title": "Kirbymadness Modlist",
+    "description": "Enter a Brutal, Unforgiving World of Dark Fantasy and Desire.",
+    "author": "Kimutkirby",
     "maintainers": [
-      "github/JohnDoe"
+      "github/kimut-kirby"
     ],
     "game": "skyrimspecialedition",
     "tags": [
-      "SFW",
+      "NSFW",
       "Steam",
-      "Vanilla+"
+      "Anniversary Edition",
+      "MCO",
+      "Requiem",
+      "Adult",
+      "Ostim",
+      "Total Overhaul"
     ],
-    "nsfw": false,
+    "nsfw": true,
     "image_contains_title": false,
     "force_down": false,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "https://raw.githubusercontent.com/Dylan-Perry/dp-modlists/main/wj_thumbnail-web.webp",
-      "readme": "https://keizaal.github.io/Keizaal/",
-      "download": "https://authored-files.wabbajack.org/Halgaris Helper.wabbajack_29d245c9-5f7f-4394-b600-a22e43427337",
-      "machineURL": "JohnsSkyrimMakeover",
-      "discordURL": "https://discord.gg/wabbajack"
+      "image": "https://raw.githubusercontent.com/kimutkirby/Kirbymadness-Modlist/refs/heads/main/1%20Kirbymadness%20WEBP.webp",
+      "readme": "https://github.com/kimutkirby/Kirbymadness-Modlist/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/Kirbykings%20Modlist%20NSFW%20Edition.wabbajack_aec5dfb9-aaf1-4d51-9267-3b00b5c1e1ca",
+      "machineURL": "KirbymadnessModlist",
+      "discordURL": "https://discord.com/invite/4N4rWBFVKP"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "e1+K7eJbDJw=",
-      "Size": 0,
-      "NumberOfArchives": 14,
-      "SizeOfArchives": 135206078,
-      "NumberOfInstalledFiles": 1311,
-      "SizeOfInstalledFiles": 336453775
+      "Hash": "YUqtJjkRAxA=",
+      "Size": 1797043756,
+      "NumberOfArchives": 2841,
+      "SizeOfArchives": 245916030886,
+      "NumberOfInstalledFiles": 654808,
+      "SizeOfInstalledFiles": 425701693543
     },
     "version": "1.0.0"
   }
-]
