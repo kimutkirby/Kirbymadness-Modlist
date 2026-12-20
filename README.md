@@ -7,7 +7,7 @@
 
 ## 🌟LINKS
 - Nexus: https://www.nexusmods.com/profile/Kimutkirby
-- Load Order Library: https://loadorderlibrary.com/lists/kirbykings-modlist-nsfw-edition-2
+- Load Order Library: https://loadorderlibrary.com/lists/kirbymadness-modlist
 - Patreon: https://www.patreon.com/11775487/join
 - Buy Me A Coffe: https://www.buymeacoffee.com/Kimutkirby
 
